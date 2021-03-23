@@ -32,6 +32,32 @@ content-type: application/json
 - body
 url: string
 ```
+### 회원가입
+- url: POST /user
+- request
+```
+- header
+  - content-type:application/json
+- body
+{
+    "name":{string},
+    "email":{string},
+    "nickname":{string},
+    "password":{string},
+    "gender":{string},
+    "birthday":{string},
+    "checkServiceTerms":{boolean},
+    "checkPrivacyPolicy":{boolean},
+    "checkReceivingConsent":{boolean}
+}
+```
+- response
+```
+- header
+content-type: application/json
+- body
+id: string
+```
 ### Logout
 - url: GET /auth/logout
 - request
